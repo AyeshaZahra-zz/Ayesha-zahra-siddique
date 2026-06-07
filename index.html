@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Expense Tracker</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Expense Tracker</h1>
+
+  <form id="expenseForm">
+    <input id="title" type="text" placeholder="Title" required>
+    <input id="amount" type="number" placeholder="Amount" required>
+    <input id="category" type="text" placeholder="Category" required>
+    <input id="date" type="date" required>
+    <input id="notes" type="text" placeholder="Notes optional">
+
+    <button type="submit">Add Expense</button>
+  </form>
+
+  <h2>Total Spent: <span id="total">0</span></h2>
+
+<h2>Category Summary</h2>
+<div id="categorySummary"></div>
+
+<h3 class="chart-title">Expense Distribution</h3>
+<canvas id="expenseChart"></canvas>
+
+  <h2>All Expenses</h2>
+  <div id="expenseList"></div>
+
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+<script src="https://cdn.jsdelivr.net/npm/chartjs-plugin-datalabels"></script>
+
+<script src="script.js"></script>
+</body>
+</html>
+
